@@ -100,7 +100,8 @@
     var caidas = (datos.fuentes || []).filter(function (f) { return !f.ok; });
     if (caidas.length) {
       app.appendChild(el("p", "aviso", "No se pudo leer en la última actualización: " +
-        caidas.map(function (f) { return nombreFuente(f.id); }).join(", ") +
+        caidas.map(function (f) { return nombreFuente(f.id); })
+          .filter(function (n, i, t) { return t.indexOf(n) === i; }).join(", ") +
         ". La lista puede estar incompleta."));
     }
 
