@@ -70,7 +70,7 @@ Detalle por fuente, límites y supuestos: ver `INFORME.md`.
 Wix no ejecuta este script. El esquema es:
 
 1. Este repositorio vive en GitHub. `.github/workflows/actualizar.yml` ejecuta el recolector una vez al día y guarda `novedades.json` y `estado.json` en el mismo repositorio.
-2. GitHub Pages publica el repositorio, de modo que el archivo queda en `https://rhfzy8hwg5-cloud.github.io/novedades-Derechos-de-aguas/novedades.json`.
-3. `wix/novedades-wix.html` es el bloque que se pega en Wix como código HTML incrustado. Antes de pegarlo hay que reemplazar `URL_NOVEDADES` por la dirección del paso 2. Los colores y la tipografía se ajustan en el bloque `:root` del mismo archivo.
+2. El bloque lee el archivo directo desde el repositorio público, en `https://raw.githubusercontent.com/rhfzy8hwg5-cloud/novedades-Derechos-de-aguas/main/novedades.json`. No requiere GitHub Pages. GitHub guarda esa respuesta en caché unos 5 minutos.
+3. `wix/novedades-wix.html` es el bloque que se pega en Wix como código HTML incrustado, completo. Los colores y la tipografía se ajustan en el bloque `:root` del mismo archivo.
 
-El repositorio debe ser público para usar GitHub Pages en el plan gratuito: todo lo que se suba (script, `fuentes.json`, informe) queda a la vista.
+El repositorio debe mantenerse público para que el sitio pueda leer el archivo: todo lo que contiene queda a la vista.
