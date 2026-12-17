@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-16T21:29:42-03:00",
+  "generado": "2026-12-16T21:39:06-03:00",
   "fuentes": [
     {
       "id": "dga-noticias",
@@ -15,15 +15,15 @@
     },
     {
       "id": "leychile-codigo-aguas",
-      "ok": true,
-      "items": 1,
-      "error": null
+      "ok": false,
+      "items": 0,
+      "error": "JSON: el servicio JSON no devolvió la norma; XML: HTTP 401 al leer https://www.leychile.cl/Consulta/obtxml"
     },
     {
       "id": "leychile-ley-21435",
-      "ok": true,
-      "items": 1,
-      "error": null
+      "ok": false,
+      "items": 0,
+      "error": "JSON: el servicio JSON no devolvió la norma; XML: HTTP 401 al leer https://www.leychile.cl/Consulta/obtxml"
     },
     {
       "id": "dga-legislacion",
@@ -163,30 +163,6 @@
       "url": "https://dga.mop.gob.cl/dga-capacita-a-servicios-sanitarios-rurales-de-la-region-metropolitana-en-toma-de-muestras-de-calidad-en-pozos/",
       "documento": null,
       "identificador": null,
-      "nuevo": false
-    },
-    {
-      "id": "leychile-codigo-aguas:5605:2026-10-09",
-      "fuente_id": "leychile-codigo-aguas",
-      "clase": "modificacion",
-      "fecha": "2026-10-09",
-      "titulo": "FIJA TEXTO DEL CODIGO DE AGUAS",
-      "extracto": "Ley 21841 Art. 2 D.O. 09.10.2026",
-      "url": "https://www.bcn.cl/leychile/navegar?idNorma=5605&idVersion=2026-10-09",
-      "documento": null,
-      "identificador": "idNorma 5605",
-      "nuevo": false
-    },
-    {
-      "id": "leychile-ley-21435:1174443:2026-10-09",
-      "fuente_id": "leychile-ley-21435",
-      "clase": "modificacion",
-      "fecha": "2026-10-09",
-      "titulo": "REFORMA EL CÓDIGO DE AGUAS",
-      "extracto": "Ley 21841 Art. 1 N° 1 D.O. 09.10.2026; Ley 21841 Art. 1 N° 2 a) D.O. 09.10.2026; Ley 21841 Art. 1 N° 2 b) D.O. 09.10.2026; Ley 21841 Art. 1 N° 3 a), i y ii D.O. 09.10.2026; Ley 21841 Art. 1 N° 3 b) D.O. 09.10.2026; Ley 21841 Art. 1 N° 4 D.O. 09.10.2026; Ley 21841 Art. 1 N° 5 D.O. 09.10.2026",
-      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1174443&idVersion=2026-10-09",
-      "documento": null,
-      "identificador": "idNorma 1174443",
       "nuevo": false
     },
     {
