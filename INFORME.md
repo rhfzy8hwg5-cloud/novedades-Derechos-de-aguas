@@ -69,6 +69,23 @@ El archivo entregado corresponde a la tercera ejecución, por eso todos los item
 - **Corregido:** la dirección corta `/zonas-de-prohibicion/` del encargo redirige a `https://dga.mop.gob.cl/document/zonas-de-prohibicion/`, una ficha sin contenido. La dirección que indica el estudio, bajo `/derechos-de-agua/proteccion-de-las-fuentes/`, se lee bien y es la que quedó en `fuentes.json`.
 - **Sin verificar en ejecución real:** la detección de un cambio (no hubo cambios entre las dos ejecuciones). Está cubierta por una prueba automática.
 
+## Ejecución en GitHub Actions
+
+**Comprobado (16-12-2026, 21:39):** la tarea `Actualizar novedades` se ejecutó completa en GitHub y guardó `novedades.json` y `estado.json` en el repositorio.
+
+| Fuente | Resultado desde GitHub |
+|---|---|
+| DGA Noticias | Funciona (20 items) |
+| Diario Oficial | Funciona (0 coincidencias) |
+| Páginas DGA vigiladas (5) | Funcionan |
+| LeyChile, Código de Aguas y Ley 21.435 | **Fallan.** El servicio JSON no devolvió la norma y el XML respondió HTTP 401 (aviso de API-KEY). |
+
+**Interpretación:** LeyChile rechaza las consultas sin clave cuando provienen de los servidores de GitHub; las mismas consultas respondieron bien desde el equipo donde se desarrolló el script. Con una sola ejecución no se puede afirmar que el rechazo sea permanente.
+
+**Efecto:** mientras dure, el sitio no mostrará los dos items de normas y el bloque avisará que BCN · Ley Chile no se pudo leer. No se usan datos anteriores.
+
+**Pendiente:** solicitar la API-KEY a la BCN y conocer el formato de la nueva API para adaptar el lector. El script no intenta saltar el bloqueo.
+
 ## Supuestos de diseño
 
 1. `clase`: `noticia` para DGA, `acto` para el Diario Oficial, `modificacion` para LeyChile. `norma` queda disponible sin uso.
