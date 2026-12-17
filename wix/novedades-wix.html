@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Novedades oficiales de aguas</title>
+<style>
+  /* Ajusta estos valores para igualar el estilo del sitio */
+  :root {
+    --fondo: #ffffff;
+    --texto: #1c2b36;
+    --texto-suave: #5b6b76;
+    --acento: #0b5c7a;
+    --linea: #dfe6ea;
+    --aviso-fondo: #fff6e5;
+    --aviso-texto: #7a4b00;
+    --fuente: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 16px; background: var(--fondo); color: var(--texto);
+         font: 15px/1.5 var(--fuente); }
+  h2 { font-size: 1.05rem; margin: 28px 0 8px; }
+  a { color: var(--acento); }
+  .filtros { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; }
+  .filtros button { font: inherit; font-size: .85rem; padding: 6px 14px; cursor: pointer;
+         border: 1px solid var(--linea); border-radius: 999px; background: none; color: var(--texto); }
+  .filtros button[aria-pressed="true"] { background: var(--acento); border-color: var(--acento); color: #fff; }
+  ul { list-style: none; margin: 0; padding: 0; }
+  .item { padding: 14px 0; border-top: 1px solid var(--linea); }
+  .meta { font-size: .8rem; color: var(--texto-suave); display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; }
+  .nuevo { background: var(--acento); color: #fff; border-radius: 4px; padding: 0 6px; font-size: .72rem; }
+  .titulo { display: block; margin: 4px 0; font-weight: 600; text-decoration: none; overflow-wrap: anywhere; }
+  .titulo:hover, .titulo:focus { text-decoration: underline; }
+  .extracto { margin: 0; color: var(--texto-suave); font-size: .9rem; overflow-wrap: anywhere; }
+  .doc { font-size: .85rem; }
+  .mas { margin-top: 12px; font: inherit; padding: 8px 16px; cursor: pointer; border-radius: 6px;
+         border: 1px solid var(--acento); background: none; color: var(--acento); }
+  .aviso { background: var(--aviso-fondo); color: var(--aviso-texto); padding: 10px 12px;
+           border-radius: 6px; font-size: .85rem; margin: 12px 0; }
+  .pie { margin-top: 20px; padding-top: 12px; border-top: 1px solid var(--linea);
+         font-size: .78rem; color: var(--texto-suave); }
+  .vacio { color: var(--texto-suave); padding: 12px 0; }
+  .cambio a { overflow-wrap: anywhere; }
+</style>
+</head>
+<body>
+<div id="app" aria-live="polite"><p class="vacio">Cargando novedades…</p></div>
+
+<script>
+(function () {
+  "use strict";
+
+  // Dirección pública del archivo que genera actualizar_fuentes.py
+  var URL_NOVEDADES = "https://rhfzy8hwg5-cloud.github.io/novedades-Derechos-de-aguas/novedades.json";
+  var POR_PAGINA = 10;
+
+  var FUENTES = {
+    "dga-noticias": "DGA · Noticias",
+    "diario-oficial": "Diario Oficial",
+    "leychile-codigo-aguas": "BCN · Ley Chile",
+    "leychile-ley-21435": "BCN · Ley Chile",
+    "dga-legislacion": "DGA · Legislación",
+    "dga-patente-no-uso": "DGA · Patente por no uso",
+    "dga-decretos-escasez": "DGA · Decretos de escasez",
+    "dga-zonas-prohibicion": "DGA · Zonas de prohibición",
+    "dga-areas-restriccion": "DGA · Áreas de restricción"
+  };
+  var FILTROS = [
+    ["todo", "Todo"],
+    ["noticia", "Noticias DGA"],
+    ["acto", "Diario Oficial"],
+    ["modificacion", "Normas"]
+  ];
+
+  var app = document.getElementById("app");
+  var datos = null, filtro = "todo", visibles = POR_PAGINA;
+
+  function el(etiqueta, clase, texto) {
+    var n = document.createElement(etiqueta);
+    if (clase) n.className = clase;
+    if (texto != null) n.textContent = texto;
+    return n;
+  }
+  function enlace(url, texto, clase) {
+    // Solo se enlazan direcciones https; cualquier otra cosa queda como texto
+    if (typeof url !== "string" || url.indexOf("https://") !== 0) return el("span", clase, texto);
+    var a = el("a", clase, texto);
+    a.href = url; a.target = "_blank"; a.rel = "noopener noreferrer";
+    return a;
+  }
+  function fecha(iso) {
+    var m = /^(\d{4})-(\d{2})-(\d{2})/.exec(iso || "");
+    return m ? m[3] + "-" + m[2] + "-" + m[1] : "Sin fecha";
+  }
+  function nombreFuente(id) { return FUENTES[id] || id; }
+
+  function pintar() {
+    app.textContent = "";
+
+    var caidas = (datos.fuentes || []).filter(function (f) { return !f.ok; });
+    if (caidas.length) {
+      app.appendChild(el("p", "aviso", "No se pudo leer en la última actualización: " +
+        caidas.map(function (f) { return nombreFuente(f.id); }).join(", ") +
+        ". La lista puede estar incompleta."));
+    }
+
+    var barra = el("div", "filtros");
+    FILTROS.forEach(function (f) {
+      var b = el("button", null, f[1]);
+      b.type = "button";
+      b.setAttribute("aria-pressed", String(filtro === f[0]));
+      b.onclick = function () { filtro = f[0]; visibles = POR_PAGINA; pintar(); };
+      barra.appendChild(b);
+    });
+    app.appendChild(barra);
+
+    var items = (datos.items || []).filter(function (it) {
+      return filtro === "todo" || it.clase === filtro;
+    });
+    if (!items.length) {
+      app.appendChild(el("p", "vacio", "Sin publicaciones en esta categoría en el período revisado."));
+    } else {
+      var lista = el("ul");
+      items.slice(0, visibles).forEach(function (it) {
+        var li = el("li", "item");
+        var meta = el("div", "meta");
+        meta.appendChild(el("span", null, fecha(it.fecha)));
+        meta.appendChild(el("span", null, nombreFuente(it.fuente_id)));
+        if (it.identificador) meta.appendChild(el("span", null, it.identificador));
+        if (it.nuevo) meta.appendChild(el("span", "nuevo", "Nuevo"));
+        li.appendChild(meta);
+        li.appendChild(enlace(it.url, it.titulo || "(sin título en la fuente)", "titulo"));
+        if (it.extracto) {
+          var previo = it.clase === "modificacion" ? "Última modificación según notas de Ley Chile: " : "";
+          li.appendChild(el("p", "extracto", previo + it.extracto));
+        }
+        if (it.documento) li.appendChild(enlace(it.documento, "Ver documento oficial (PDF)", "doc"));
+        lista.appendChild(li);
+      });
+      app.appendChild(lista);
+      if (items.length > visibles) {
+        var mas = el("button", "mas", "Ver más (" + (items.length - visibles) + ")");
+        mas.type = "button";
+        mas.onclick = function () { visibles += POR_PAGINA; pintar(); };
+        app.appendChild(mas);
+      }
+    }
+
+    var cambios = datos.cambios || [];
+    if (cambios.length) {
+      app.appendChild(el("h2", null, "Cambios detectados en páginas de la DGA"));
+      var lc = el("ul");
+      cambios.forEach(function (c) {
+        var li = el("li", "item cambio");
+        var meta = el("div", "meta");
+        meta.appendChild(el("span", null, "Detectado el " + fecha(c.detectado)));
+        li.appendChild(meta);
+        li.appendChild(enlace(c.url, nombreFuente(c.fuente_id), "titulo"));
+        var nuevos = c.enlaces_nuevos || [];
+        if (!nuevos.length) {
+          li.appendChild(el("p", "extracto", "Cambió el contenido de la página, sin documentos nuevos."));
+        } else {
+          var sub = el("ul");
+          nuevos.forEach(function (n) {
+            var s = el("li");
+            s.appendChild(enlace(n.url, n.texto || n.url, "doc"));
+            sub.appendChild(s);
+          });
+          li.appendChild(sub);
+        }
+        lc.appendChild(li);
+      });
+      app.appendChild(lc);
+    }
+
+    app.appendChild(el("p", "pie",
+      "Recopilación automática de fuentes oficiales (DGA, Diario Oficial, BCN · Ley Chile). " +
+      "Títulos y extractos son los de cada fuente. Última actualización: " + fecha(datos.generado) +
+      ". Antes de actuar, revise el documento oficial enlazado."));
+  }
+
+  fetch(URL_NOVEDADES, { cache: "no-store" })
+    .then(function (r) { if (!r.ok) throw new Error("HTTP " + r.status); return r.json(); })
+    .then(function (d) { datos = d; pintar(); })
+    .catch(function () {
+      app.textContent = "";
+      app.appendChild(el("p", "aviso", "No fue posible cargar las novedades en este momento."));
+    });
+})();
+</script>
+</body>
+</html>

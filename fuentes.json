@@ -1,0 +1,307 @@
+{
+  "_nota": "Registro de fuentes construido a partir del estudio 'Fuentes de información DAA' (corte 16-12-2026). El recolector lee solo las fuentes con tipo 'oficial' y un metodo automatizado; las de metodo 'manual' y las de terceros quedan registradas pero no se leen.",
+  "fuentes": [
+    {
+      "id": "dga-noticias",
+      "nombre": "DGA - Noticias",
+      "tipo": "oficial",
+      "metodo": "wordpress",
+      "url": "https://dga.mop.gob.cl/wp-json/wp/v2/posts",
+      "url_respaldo": "https://dga.mop.gob.cl/feed/"
+    },
+    {
+      "id": "diario-oficial",
+      "nombre": "Diario Oficial - Sumario de Normas Generales",
+      "tipo": "oficial",
+      "metodo": "diario_oficial",
+      "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php",
+      "dias": 7,
+      "terminos": [
+        "Dirección General de Aguas",
+        "Código de Aguas",
+        "derechos de aprovechamiento",
+        "comunidad de aguas",
+        "escasez hídrica",
+        "zona de prohibición",
+        "área de restricción"
+      ]
+    },
+    {
+      "id": "leychile-codigo-aguas",
+      "nombre": "BCN LeyChile - Código de Aguas (DFL 1122 de 1981)",
+      "tipo": "oficial",
+      "metodo": "leychile",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=5605",
+      "id_norma": "5605"
+    },
+    {
+      "id": "leychile-ley-21435",
+      "nombre": "BCN LeyChile - Ley 21.435",
+      "tipo": "oficial",
+      "metodo": "leychile",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1174443",
+      "id_norma": "1174443"
+    },
+    {
+      "id": "dga-legislacion",
+      "nombre": "DGA - Legislación, normativa y circulares",
+      "tipo": "oficial",
+      "metodo": "vigilancia",
+      "url": "https://dga.mop.gob.cl/legislacion/"
+    },
+    {
+      "id": "dga-patente-no-uso",
+      "nombre": "DGA - Patente por no uso",
+      "tipo": "oficial",
+      "metodo": "vigilancia",
+      "url": "https://dga.mop.gob.cl/derechos-de-agua/patente-por-no-uso/"
+    },
+    {
+      "id": "dga-decretos-escasez",
+      "nombre": "DGA - Decretos de escasez",
+      "tipo": "oficial",
+      "metodo": "vigilancia",
+      "url": "https://dga.mop.gob.cl/derechos-de-agua/proteccion-de-las-fuentes/decretos-de-escasez-2/"
+    },
+    {
+      "id": "dga-zonas-prohibicion",
+      "nombre": "DGA - Zonas de prohibición",
+      "tipo": "oficial",
+      "metodo": "vigilancia",
+      "url": "https://dga.mop.gob.cl/derechos-de-agua/proteccion-de-las-fuentes/zonas-de-prohibicion/"
+    },
+    {
+      "id": "dga-areas-restriccion",
+      "nombre": "DGA - Áreas de restricción",
+      "tipo": "oficial",
+      "metodo": "vigilancia",
+      "url": "https://dga.mop.gob.cl/derechos-de-agua/proteccion-de-las-fuentes/areas-de-restriccion/"
+    },
+    {
+      "id": "dga-rpou",
+      "nombre": "DGA - Registro Público de Organizaciones de Usuarios",
+      "tipo": "oficial",
+      "metodo": "manual",
+      "url": "https://dga.mop.gob.cl/servicios-de-informacion/catastro-publico-de-aguas/registro-publico-de-organizaciones-de-usuarios/",
+      "frecuencia": "mensual"
+    },
+    {
+      "id": "dga-directorio-autoridades",
+      "nombre": "DGA - Directorio de autoridades",
+      "tipo": "oficial",
+      "metodo": "manual",
+      "url": "https://dga.mop.gob.cl/directorio-de-autoridades/",
+      "frecuencia": "mensual"
+    },
+    {
+      "id": "dga-boletines",
+      "nombre": "DGA - Boletines hidrológicos",
+      "tipo": "oficial",
+      "metodo": "manual",
+      "url": "https://dga.mop.gob.cl/servicios-de-informacion/boletines/",
+      "frecuencia": "mensual"
+    },
+    {
+      "id": "bcn-resumenes-leyes",
+      "nombre": "BCN - Resúmenes de leyes",
+      "tipo": "oficial",
+      "metodo": "manual",
+      "url": "https://www.bcn.cl/js_unificado/resumenes-de-leyes",
+      "frecuencia": "semanal"
+    },
+    {
+      "id": "contraloria-dictamenes",
+      "nombre": "Contraloría General de la República - Dictámenes",
+      "tipo": "oficial",
+      "metodo": "manual",
+      "url": "https://www.contraloria.cl/",
+      "frecuencia": "semanal"
+    },
+    {
+      "id": "senado-tramitacion",
+      "nombre": "Senado - Tramitación de proyectos",
+      "tipo": "oficial",
+      "metodo": "manual",
+      "url": "https://tramitacion.senado.cl/",
+      "frecuencia": "semanal"
+    },
+    {
+      "id": "senado-comision-recursos-hidricos",
+      "nombre": "Senado - Comisión de Recursos Hídricos, Desertificación y Sequía",
+      "tipo": "oficial",
+      "metodo": "manual",
+      "url": "https://tramitacion.senado.cl/appsenado/index.php?mo=comisiones&ac=ficha&id=1009&tipo_comision=10",
+      "frecuencia": "semanal"
+    },
+    {
+      "id": "camara-diputados",
+      "nombre": "Cámara de Diputadas y Diputados",
+      "tipo": "oficial",
+      "metodo": "manual",
+      "url": "https://www.camara.cl/",
+      "frecuencia": "semanal"
+    },
+    {
+      "id": "poder-judicial",
+      "nombre": "Poder Judicial",
+      "tipo": "oficial",
+      "metodo": "manual",
+      "url": "https://www.pjud.cl/",
+      "frecuencia": "semanal"
+    },
+    {
+      "id": "mop-noticias",
+      "nombre": "Ministerio de Obras Públicas - Noticias",
+      "tipo": "oficial",
+      "metodo": "manual",
+      "url": "https://www.mop.gob.cl/",
+      "frecuencia": "semanal"
+    },
+    {
+      "id": "ciren-noticias",
+      "nombre": "CIREN - Noticias",
+      "tipo": "oficial",
+      "metodo": "manual",
+      "url": "https://www.ciren.cl/noticias",
+      "frecuencia": "mensual"
+    },
+    {
+      "id": "resumenoficial",
+      "nombre": "resumenoficial.cl (agregador privado del D.O.)",
+      "tipo": "agregador",
+      "url": "https://resumenoficial.cl/ministerios/ministerio-de-obras-publicas/dga/"
+    },
+    {
+      "id": "diario-constitucional",
+      "nombre": "Diario Constitucional",
+      "tipo": "prensa_juridica",
+      "url": "https://www.diarioconstitucional.cl/"
+    },
+    {
+      "id": "veredictum",
+      "nombre": "Veredictum",
+      "tipo": "prensa_juridica",
+      "url": "https://veredictum.cl/"
+    },
+    {
+      "id": "doe-actualidad-juridica",
+      "nombre": "DOE Actualidad Jurídica",
+      "tipo": "prensa_juridica",
+      "url": "https://actualidadjuridica.doe.cl/"
+    },
+    {
+      "id": "estado-diario",
+      "nombre": "Estado Diario",
+      "tipo": "prensa_juridica",
+      "url": "https://estadodiario.com/"
+    },
+    {
+      "id": "t13",
+      "nombre": "T13 Reportajes",
+      "tipo": "prensa",
+      "url": "https://www.t13.cl/"
+    },
+    {
+      "id": "biobiochile",
+      "nombre": "BioBioChile",
+      "tipo": "prensa",
+      "url": "https://www.biobiochile.cl/"
+    },
+    {
+      "id": "emol",
+      "nombre": "Emol",
+      "tipo": "prensa",
+      "url": "https://www.emol.com/"
+    },
+    {
+      "id": "correo-del-agua",
+      "nombre": "Correo del Agua",
+      "tipo": "prensa",
+      "url": "https://correodelagua.com/"
+    },
+    {
+      "id": "diario-fruticola",
+      "nombre": "Diario Frutícola",
+      "tipo": "prensa",
+      "url": "https://www.diariofruticola.cl/"
+    },
+    {
+      "id": "redimin",
+      "nombre": "Redimin",
+      "tipo": "prensa",
+      "url": "https://www.redimin.cl/"
+    },
+    {
+      "id": "cpi-chile",
+      "nombre": "CPI Chile",
+      "tipo": "prensa",
+      "url": "https://cpichile.org/"
+    },
+    {
+      "id": "achda",
+      "nombre": "Asociación Chilena de Derecho de Aguas (ACHDA)",
+      "tipo": "gremio",
+      "url": "https://achda.cl/"
+    },
+    {
+      "id": "jv-rio-elqui",
+      "nombre": "Junta de Vigilancia del Río Elqui",
+      "tipo": "gremio",
+      "url": "https://www.rioelqui.cl/"
+    },
+    {
+      "id": "consejo-minero",
+      "nombre": "Consejo Minero",
+      "tipo": "gremio",
+      "url": "https://consejominero.cl/"
+    },
+    {
+      "id": "cdga-uc",
+      "nombre": "Centro de Derecho y Gestión de Aguas UC",
+      "tipo": "academia",
+      "url": "https://derechoygestionaguas.uc.cl/"
+    },
+    {
+      "id": "garnham",
+      "nombre": "Garnham Abogados",
+      "tipo": "estudio_juridico",
+      "url": "https://garnham.com/"
+    },
+    {
+      "id": "bustos-inserrato",
+      "nombre": "Bustos Inserrato Abogados",
+      "tipo": "estudio_juridico",
+      "url": "https://bustosinserratoabogados.cl/"
+    },
+    {
+      "id": "araya-cia",
+      "nombre": "Araya & Cía",
+      "tipo": "estudio_juridico",
+      "url": "https://araya.cl/"
+    },
+    {
+      "id": "cruzat",
+      "nombre": "Cruzat",
+      "tipo": "estudio_juridico",
+      "url": "https://cruzat.com/"
+    },
+    {
+      "id": "occ-ingenieria",
+      "nombre": "OCC Ingeniería",
+      "tipo": "estudio_juridico",
+      "url": "https://occingenieria.cl/"
+    },
+    {
+      "id": "aylwin",
+      "nombre": "Aylwin Abogados",
+      "tipo": "estudio_juridico",
+      "url": "https://aylwin.cl/"
+    },
+    {
+      "id": "ouaguas",
+      "nombre": "ouaguas.cl",
+      "tipo": "plataforma_privada",
+      "url": "https://ouaguas.cl/"
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+name: Actualizar novedades
+
+on:
+  schedule:
+    - cron: "17 10 * * *"   # todos los días, 10:17 UTC (07:17 en Chile en horario de verano)
+  workflow_dispatch:        # permite ejecutarlo a mano desde la pestaña Actions
+
+permissions:
+  contents: write
+
+concurrency:
+  group: actualizar-novedades
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python actualizar_fuentes.py
+      - name: Guardar novedades.json y estado.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add novedades.json estado.json
+          git diff --cached --quiet || git commit -m "Actualiza novedades"
+          git push

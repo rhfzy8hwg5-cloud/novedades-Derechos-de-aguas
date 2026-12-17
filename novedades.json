@@ -1,0 +1,326 @@
+{
+  "generado": "2026-12-16T21:29:42-03:00",
+  "fuentes": [
+    {
+      "id": "dga-noticias",
+      "ok": true,
+      "items": 20,
+      "error": null
+    },
+    {
+      "id": "diario-oficial",
+      "ok": true,
+      "items": 0,
+      "error": null
+    },
+    {
+      "id": "leychile-codigo-aguas",
+      "ok": true,
+      "items": 1,
+      "error": null
+    },
+    {
+      "id": "leychile-ley-21435",
+      "ok": true,
+      "items": 1,
+      "error": null
+    },
+    {
+      "id": "dga-legislacion",
+      "ok": true,
+      "items": 0,
+      "error": null
+    },
+    {
+      "id": "dga-patente-no-uso",
+      "ok": true,
+      "items": 0,
+      "error": null
+    },
+    {
+      "id": "dga-decretos-escasez",
+      "ok": true,
+      "items": 0,
+      "error": null
+    },
+    {
+      "id": "dga-zonas-prohibicion",
+      "ok": true,
+      "items": 0,
+      "error": null
+    },
+    {
+      "id": "dga-areas-restriccion",
+      "ok": true,
+      "items": 0,
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "id": "dga-noticias:987613828",
+      "fuente_id": "dga-noticias",
+      "clase": "noticia",
+      "fecha": "2026-12-15",
+      "titulo": "DGA instala dos estaciones meteorológicas en Juan Fernández",
+      "extracto": "La iniciativa permitirá obtener información estratégica para la gestión de los recursos hídricos y la prevención de riesgos en el archipiélago.",
+      "url": "https://dga.mop.gob.cl/dga-instala-dos-estaciones-meteorologicas-en-juan-fernandez/",
+      "documento": null,
+      "identificador": null,
+      "nuevo": false
+    },
+    {
+      "id": "dga-noticias:987613839",
+      "fuente_id": "dga-noticias",
+      "clase": "noticia",
+      "fecha": "2026-12-15",
+      "titulo": "DGA mantiene despliegue en terreno para fiscalización, vigilancia y monitoreo de los recursos hídricos",
+      "extracto": "En el caso de Los Bronces, los equipos especializados de la Dirección General de Aguas ya han realizado 7 visitas a terreno desde fines de noviembre, lo que se suma a las acciones que periódicamente desarrolla el Servicio para recabar información y tomar muestras en los cauces.",
+      "url": "https://dga.mop.gob.cl/dga-mantiene-despliegue-en-terreno-para-fiscalizacion-vigilancia-y-monitoreo-de-los-recursos-hidricos/",
+      "documento": null,
+      "identificador": null,
+      "nuevo": false
+    },
+    {
+      "id": "dga-noticias:987613712",
+      "fuente_id": "dga-noticias",
+      "clase": "noticia",
+      "fecha": "2026-12-03",
+      "titulo": "Se realizó décima sesión de la Mesa Estratégica de Recursos Hídricos de la cuenca del río Valdivia",
+      "extracto": "Esta instancia de gobernanza fundamental para la disponibilidad del recurso hídrico en la Cuenca reunió a representantes del ámbito público, privado y de las comunidades.",
+      "url": "https://dga.mop.gob.cl/se-realizo-decima-sesion-de-la-mesa-estrategica-de-recursos-hidricos-de-la-cuenca-del-rio-valdivia/",
+      "documento": null,
+      "identificador": null,
+      "nuevo": false
+    },
+    {
+      "id": "dga-noticias:987613683",
+      "fuente_id": "dga-noticias",
+      "clase": "noticia",
+      "fecha": "2026-11-30",
+      "titulo": "Inician su labor mesas de apoyo a DGA en elaboración de reglamentos de la ley de desalinización",
+      "extracto": "Si bien las mesas no serán resolutivas, desde la DGA se destacó la relevancia de escuchar a las distintas voces con experiencia en materia de desalación en la elaboración del marco regulatorio que regirá el desarrollo de la desalinización en nuestro país.",
+      "url": "https://dga.mop.gob.cl/inician-su-labor-mesas-de-apoyo-a-dga-en-elaboracion-de-reglamentos-de-la-ley-de-desalinizacion/",
+      "documento": null,
+      "identificador": null,
+      "nuevo": false
+    },
+    {
+      "id": "dga-noticias:987613491",
+      "fuente_id": "dga-noticias",
+      "clase": "noticia",
+      "fecha": "2026-11-13",
+      "titulo": "Talleres de participación ciudadana en Socaire, Camar y Peine para PERH de cuenca del Salar de Atacama",
+      "extracto": "Se trata de convocatorias abiertas para todos los actores locales que quieran compartir su conocimiento sobre los usos históricos y actuales del agua, los conflictos asociados y los cambios que han observado en sus fuentes, para identificar oportunidades en pos de la seguridad hídrica.",
+      "url": "https://dga.mop.gob.cl/talleres-de-participacion-ciudadana-en-socaire-camar-y-peine-para-perh-de-cuenca-del-salar-de-atacama/",
+      "documento": null,
+      "identificador": null,
+      "nuevo": false
+    },
+    {
+      "id": "dga-noticias:987613482",
+      "fuente_id": "dga-noticias",
+      "clase": "noticia",
+      "fecha": "2026-11-11",
+      "titulo": "Equipos de la DGA participan en campaña de monitoreo del sistema lacustre del Lago Vichuquén",
+      "extracto": "La instancia permitió fortalecer la coordinación interinstitucional y recoger antecedentes que contribuirán a la elaboración de la Norma Secundaria de Calidad Ambiental (NSCA) del sistema lacustre.",
+      "url": "https://dga.mop.gob.cl/equipos-de-la-dga-participan-en-campana-de-monitoreo-del-sistema-lacustre-del-lago-vichuquen/",
+      "documento": null,
+      "identificador": null,
+      "nuevo": false
+    },
+    {
+      "id": "dga-noticias:987613335",
+      "fuente_id": "dga-noticias",
+      "clase": "noticia",
+      "fecha": "2026-10-20",
+      "titulo": "DGA encabeza tercera sesión de Mesa Estratégica de Recursos Hídricos de la cuenca del río Copiapó",
+      "extracto": "En el encuentro, desarrollado en el salón auditorio de la Cámara Chilena de la Construcción en la ciudad de Copiapó, participaron más de una veintena de representantes de los distintos organismos vinculados al tema hídrico.",
+      "url": "https://dga.mop.gob.cl/dga-encabeza-tercera-sesion-de-mesa-estrategica-de-recursos-hidricos-de-la-cuenca-del-rio-copiapo/",
+      "documento": null,
+      "identificador": null,
+      "nuevo": false
+    },
+    {
+      "id": "dga-noticias:987613324",
+      "fuente_id": "dga-noticias",
+      "clase": "noticia",
+      "fecha": "2026-10-19",
+      "titulo": "Director General (s) de la DGA participa en encuentro internacional sobre resiliencia hídrica en Montevideo",
+      "extracto": "El seminario, organizado por el Banco Interamericano de Desarrollo (BID), el Ministerio de Ambiente de Uruguay y la empresa Obras Sanitarias del Estado del mismo país, contó con una serie de charlas y presentaciones que trataron los aspectos más relevantes sobre las sequías.",
+      "url": "https://dga.mop.gob.cl/director-general-s-de-la-dga-participa-en-encuentro-internacional-sobre-resiliencia-hidrica-en-montevideo/",
+      "documento": null,
+      "identificador": null,
+      "nuevo": false
+    },
+    {
+      "id": "dga-noticias:987613305",
+      "fuente_id": "dga-noticias",
+      "clase": "noticia",
+      "fecha": "2026-10-15",
+      "titulo": "DGA capacita a Servicios Sanitarios Rurales de la Región Metropolitana en toma de muestras de calidad en pozos",
+      "extracto": "La actividad tuvo como objetivo fortalecer las capacidades técnicas de los operadores que integran la red de monitoreo de pozos de la DGA, iniciativa en la que participan los SSR desde el año 2017.",
+      "url": "https://dga.mop.gob.cl/dga-capacita-a-servicios-sanitarios-rurales-de-la-region-metropolitana-en-toma-de-muestras-de-calidad-en-pozos/",
+      "documento": null,
+      "identificador": null,
+      "nuevo": false
+    },
+    {
+      "id": "leychile-codigo-aguas:5605:2026-10-09",
+      "fuente_id": "leychile-codigo-aguas",
+      "clase": "modificacion",
+      "fecha": "2026-10-09",
+      "titulo": "FIJA TEXTO DEL CODIGO DE AGUAS",
+      "extracto": "Ley 21841 Art. 2 D.O. 09.10.2026",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=5605&idVersion=2026-10-09",
+      "documento": null,
+      "identificador": "idNorma 5605",
+      "nuevo": false
+    },
+    {
+      "id": "leychile-ley-21435:1174443:2026-10-09",
+      "fuente_id": "leychile-ley-21435",
+      "clase": "modificacion",
+      "fecha": "2026-10-09",
+      "titulo": "REFORMA EL CÓDIGO DE AGUAS",
+      "extracto": "Ley 21841 Art. 1 N° 1 D.O. 09.10.2026; Ley 21841 Art. 1 N° 2 a) D.O. 09.10.2026; Ley 21841 Art. 1 N° 2 b) D.O. 09.10.2026; Ley 21841 Art. 1 N° 3 a), i y ii D.O. 09.10.2026; Ley 21841 Art. 1 N° 3 b) D.O. 09.10.2026; Ley 21841 Art. 1 N° 4 D.O. 09.10.2026; Ley 21841 Art. 1 N° 5 D.O. 09.10.2026",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1174443&idVersion=2026-10-09",
+      "documento": null,
+      "identificador": "idNorma 1174443",
+      "nuevo": false
+    },
+    {
+      "id": "dga-noticias:987613266",
+      "fuente_id": "dga-noticias",
+      "clase": "noticia",
+      "fecha": "2026-10-08",
+      "titulo": "Dirección General de Aguas fortalece monitoreo hidrológico en Angol con la instalación de tres nuevos puntos de control fluviométrico",
+      "extracto": "Con la incorporación de tres nuevos puntos de control, la Dirección General de Aguas refuerza significativamente la cobertura de monitoreo en el área urbana de Angol, mejorando la vigilancia de los cauces con mayor incidencia en la comuna.",
+      "url": "https://dga.mop.gob.cl/direccion-general-de-aguas-fortalece-monitoreo-hidrologico-en-angol-con-la-instalacion-de-tres-nuevos-puntos-de-control-fluviometrico/",
+      "documento": null,
+      "identificador": null,
+      "nuevo": false
+    },
+    {
+      "id": "dga-noticias:987613244",
+      "fuente_id": "dga-noticias",
+      "clase": "noticia",
+      "fecha": "2026-10-05",
+      "titulo": "DGA y Conservador de Bienes Raíces de Santiago firman convenio que digitaliza traspaso de información para el Catastro Público de Aguas",
+      "extracto": "Gracias a la plataforma implementada, la información de inscripciones de derechos de aprovechamiento de aguas podrá incorporarse al Catastro Público de Aguas con trazabilidad en el flujo y mayor rapidez y fiabilidad.",
+      "url": "https://dga.mop.gob.cl/dga-y-conservador-de-bienes-raices-de-santiago-firman-convenio-que-digitaliza-traspaso-de-informacion-para-el-catastro-publico-de-aguas/",
+      "documento": null,
+      "identificador": null,
+      "nuevo": false
+    },
+    {
+      "id": "dga-noticias:987613165",
+      "fuente_id": "dga-noticias",
+      "clase": "noticia",
+      "fecha": "2026-09-30",
+      "titulo": "MOP informa recuperación hídrica: caudales estimados de los ríos aumentan 82% en promedio respecto de año 2025",
+      "extracto": "Agosto cerró con 14 embalses con más de un 80% de ocupación, versus los 9 que estaban en esta condición en igual mes del año anterior.",
+      "url": "https://dga.mop.gob.cl/mop-informa-recuperacion-hidrica-caudales-estimados-de-los-rios-aumentan-82-en-promedio-respecto-de-ano-2025/",
+      "documento": null,
+      "identificador": null,
+      "nuevo": false
+    },
+    {
+      "id": "dga-noticias:987613153",
+      "fuente_id": "dga-noticias",
+      "clase": "noticia",
+      "fecha": "2026-09-28",
+      "titulo": "Chile ya cuenta con su primer Plan de Adaptación al Cambio Climático para los Recursos Hídricos",
+      "extracto": "El instrumento contempla 10 medidas y 35 acciones para fortalecer la seguridad hídrica del país, abordando de manera integrada el acceso al agua para las personas, la protección de los ecosistemas, las actividades productivas y la resiliencia frente a sequías, inundaciones y otros impactos del cambi",
+      "url": "https://dga.mop.gob.cl/chile-ya-cuenta-con-su-primer-plan-de-adaptacion-al-cambio-climatico-para-los-recursos-hidricos/",
+      "documento": null,
+      "identificador": null,
+      "nuevo": false
+    },
+    {
+      "id": "dga-noticias:987613140",
+      "fuente_id": "dga-noticias",
+      "clase": "noticia",
+      "fecha": "2026-09-22",
+      "titulo": "Se realiza primera sesión del año de Mesa Estratégica de Recursos Hídricos de Aysén",
+      "extracto": "La iniciativa busca coordinar en un espacio de diálogo y trabajo multisectorial a actores públicos, privados y de la sociedad civil para promover acuerdos entre las distintas partes que conviven en la cuenca del río Aysén.",
+      "url": "https://dga.mop.gob.cl/se-realiza-primera-sesion-del-ano-de-mesa-estrategica-de-recursos-hidricos-de-aysen/",
+      "documento": null,
+      "identificador": null,
+      "nuevo": false
+    },
+    {
+      "id": "dga-noticias:987613122",
+      "fuente_id": "dga-noticias",
+      "clase": "noticia",
+      "fecha": "2026-09-16",
+      "titulo": "DGA del MOP fortalece red de monitoreo hídrico con nuevas estaciones en la Región de Antofagasta",
+      "extracto": "Además, se proyecta incorporar antes de fin de año nuevos puntos de monitoreo en el litoral regional.",
+      "url": "https://dga.mop.gob.cl/dga-del-mop-fortalece-red-de-monitoreo-hidrico-con-nuevas-estaciones-en-la-region-de-antofagasta/",
+      "documento": null,
+      "identificador": null,
+      "nuevo": false
+    },
+    {
+      "id": "dga-noticias:987613076",
+      "fuente_id": "dga-noticias",
+      "clase": "noticia",
+      "fecha": "2026-09-07",
+      "titulo": "DGA encabezó cuarta sesión de Mesa Estratégica de Recursos Hídricos (MERH) de cuenca del Elqui",
+      "extracto": "Para el segundo semestre de 2026 está programada al menos una MERH en cada una de las 22 cuencas priorizadas.",
+      "url": "https://dga.mop.gob.cl/dga-encabezo-cuarta-sesion-de-mesa-estrategica-de-recursos-hidricos-merh-de-cuenca-del-elqui/",
+      "documento": null,
+      "identificador": null,
+      "nuevo": false
+    },
+    {
+      "id": "dga-noticias:987613047",
+      "fuente_id": "dga-noticias",
+      "clase": "noticia",
+      "fecha": "2026-09-02",
+      "titulo": "DGA participó en primera Exposición de Montaña y Antártica en la Escuela Militar",
+      "extracto": "El subsecretario del MOP, Nicolás Balmaceda, visitó el stand del organismo, donde los asistentes pudieron conocer el trabajo que realiza la DGA para el monitoreo de 25 glaciares representativos de todo el país",
+      "url": "https://dga.mop.gob.cl/dga-participo-en-primera-exposicion-de-montana-y-antartica-en-la-escuela-militar/",
+      "documento": null,
+      "identificador": null,
+      "nuevo": false
+    },
+    {
+      "id": "dga-noticias:987613039",
+      "fuente_id": "dga-noticias",
+      "clase": "noticia",
+      "fecha": "2026-08-31",
+      "titulo": "Estudiantes de Caldera representaron a Chile en Premio Junior del Agua en Estocolmo",
+      "extracto": "Los jóvenes expusieron ante el jurado su proyecto, que propone el uso biológico de la almeja y la macha como sistemas de filtración natural para el control de la contaminación de aguas costeras.",
+      "url": "https://dga.mop.gob.cl/estudiantes-de-caldera-representaron-a-chile-en-premio-junior-del-agua-en-estocolmo/",
+      "documento": null,
+      "identificador": null,
+      "nuevo": false
+    },
+    {
+      "id": "dga-noticias:987612983",
+      "fuente_id": "dga-noticias",
+      "clase": "noticia",
+      "fecha": "2026-08-21",
+      "titulo": "DGA ejecutará programa de monitoreo y obras de infraestructura en glaciar Exploradores en Aysén",
+      "extracto": "Se podrá conocer de manera permanente la evolución del glaciar y las obras de acceso público permitirán observarlo en un recorrido nutrido de información glaciológica en todo su trayecto.",
+      "url": "https://dga.mop.gob.cl/dga-ejecutara-programa-de-monitoreo-y-obras-de-infraestructura-en-glaciar-exploradores-en-aysen/",
+      "documento": null,
+      "identificador": null,
+      "nuevo": false
+    },
+    {
+      "id": "dga-noticias:987612974",
+      "fuente_id": "dga-noticias",
+      "clase": "noticia",
+      "fecha": "2026-08-19",
+      "titulo": "Dirección General de Aguas, Ministerio de Medio Ambiente y FAO lanzan Kit de Acción Climática Municipal por el Agua",
+      "extracto": "Este instrumento, dado a conocer en el proyecto “Mi Barrio Hídrico” de Independencia, es financiado por el Fondo Verde para el Clima y entrega herramientas para que los municipios fortalezcan la adaptación hídrica frente al cambio climático.",
+      "url": "https://dga.mop.gob.cl/direccion-general-de-aguas-ministerio-de-medio-ambiente-y-fao-lanzan-kit-de-accion-climatica-municipal-por-el-agua/",
+      "documento": null,
+      "identificador": null,
+      "nuevo": false
+    }
+  ],
+  "cambios": []
+}
