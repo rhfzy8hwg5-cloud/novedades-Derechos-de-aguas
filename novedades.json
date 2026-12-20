@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-19T07:44:32-03:00",
+  "generado": "2026-12-20T07:44:50-03:00",
   "fuentes": [
     {
       "id": "dga-noticias",
@@ -11,7 +11,7 @@
       "id": "diario-oficial",
       "ok": false,
       "items": 0,
-      "error": "sin lectura en 2 de 7 días (2026-12-18: el sumario no tiene la estructura esperada; 2026-12-17: el sumario no tiene la estructura esperada)"
+      "error": "sin lectura en 3 de 7 días (2026-12-19: el sumario no tiene la estructura esperada; 2026-12-18: el sumario no tiene la estructura esperada; 2026-12-17: el sumario no tiene la estructura esperada)"
     },
     {
       "id": "leychile-codigo-aguas",
@@ -21,9 +21,9 @@
     },
     {
       "id": "leychile-ley-21435",
-      "ok": false,
-      "items": 0,
-      "error": "JSON: el servicio JSON no devolvió la norma; XML: HTTP 401 al leer https://www.leychile.cl/Consulta/obtxml"
+      "ok": true,
+      "items": 1,
+      "error": null
     },
     {
       "id": "dga-legislacion",
@@ -57,6 +57,18 @@
     }
   ],
   "items": [
+    {
+      "id": "dga-noticias:987613881",
+      "fuente_id": "dga-noticias",
+      "clase": "noticia",
+      "fecha": "2026-12-19",
+      "titulo": "DGA ordena el cierre de bocatomas del río San Francisco y de cauces, canales o sistemas que reciben sus aportes",
+      "extracto": "La Dirección General de Aguas (DGA) del MOP ordenó este 19 de diciembre a través de la resolución exenta DGA RMS N°2425 el cierre de sus bocatomas a todas las juntas de vigilancia, asociaciones de canalistas, comunidades de aguas, y en general, a todos los usuarios de aguas del Río San Francisco y a",
+      "url": "https://dga.mop.gob.cl/dga-ordena-el-cierre-de-bocatomas-del-rio-san-francisco-y-de-cauces-canales-o-sistemas-que-reciben-sus-aportes/",
+      "documento": null,
+      "identificador": null,
+      "nuevo": true
+    },
     {
       "id": "dga-noticias:987613828",
       "fuente_id": "dga-noticias",
@@ -178,6 +190,18 @@
       "nuevo": false
     },
     {
+      "id": "leychile-ley-21435:1174443:2026-10-09",
+      "fuente_id": "leychile-ley-21435",
+      "clase": "modificacion",
+      "fecha": "2026-10-09",
+      "titulo": "REFORMA EL CÓDIGO DE AGUAS",
+      "extracto": null,
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1174443&idVersion=2026-10-09",
+      "documento": null,
+      "identificador": "idNorma 1174443",
+      "nuevo": false
+    },
+    {
       "id": "dga-noticias:987613266",
       "fuente_id": "dga-noticias",
       "clase": "noticia",
@@ -293,18 +317,6 @@
       "titulo": "DGA ejecutará programa de monitoreo y obras de infraestructura en glaciar Exploradores en Aysén",
       "extracto": "Se podrá conocer de manera permanente la evolución del glaciar y las obras de acceso público permitirán observarlo en un recorrido nutrido de información glaciológica en todo su trayecto.",
       "url": "https://dga.mop.gob.cl/dga-ejecutara-programa-de-monitoreo-y-obras-de-infraestructura-en-glaciar-exploradores-en-aysen/",
-      "documento": null,
-      "identificador": null,
-      "nuevo": false
-    },
-    {
-      "id": "dga-noticias:987612974",
-      "fuente_id": "dga-noticias",
-      "clase": "noticia",
-      "fecha": "2026-08-19",
-      "titulo": "Dirección General de Aguas, Ministerio de Medio Ambiente y FAO lanzan Kit de Acción Climática Municipal por el Agua",
-      "extracto": "Este instrumento, dado a conocer en el proyecto “Mi Barrio Hídrico” de Independencia, es financiado por el Fondo Verde para el Clima y entrega herramientas para que los municipios fortalezcan la adaptación hídrica frente al cambio climático.",
-      "url": "https://dga.mop.gob.cl/direccion-general-de-aguas-ministerio-de-medio-ambiente-y-fao-lanzan-kit-de-accion-climatica-municipal-por-el-agua/",
       "documento": null,
       "identificador": null,
       "nuevo": false
