@@ -22,7 +22,8 @@
     "dga-noticias:987612974": "2026-12-16",
     "leychile-codigo-aguas:5605:2026-10-09": "2026-12-16",
     "leychile-ley-21435:1174443:2026-10-09": "2026-12-16",
-    "dga-noticias:987613881": "2026-12-20"
+    "dga-noticias:987613881": "2026-12-20",
+    "dga-noticias:987613893": "2026-12-22"
   },
   "paginas": {
     "dga-legislacion": {
@@ -153,7 +154,7 @@
         "https://dga.mop.gob.cl/uploads/sites/13/2023/07/circular_2_2016.pdf",
         "https://dga.mop.gob.cl/uploads/sites/13/2023/07/circular_1_2016.pdf"
       ],
-      "revisado": "2026-12-21"
+      "revisado": "2026-12-22"
     },
     "dga-patente-no-uso": {
       "hash": "c22313569c8ec82324cab242c059a9967875d81f9de8553ac8e6549fdbe6701c",
@@ -187,7 +188,7 @@
         "https://dga.mop.gob.cl/uploads/sites/13/2024/07/Listado_PNU_2024.xls",
         "https://dga.mop.gob.cl/uploads/sites/13/2024/07/Listado_Patente_2023.xls"
       ],
-      "revisado": "2026-12-21"
+      "revisado": "2026-12-22"
     },
     "dga-decretos-escasez": {
       "hash": "511cc23cde46753087f90001d7f656fb6f2b97f811d3a06802171d7212583a15",
@@ -201,7 +202,7 @@
         "https://dga.mop.gob.cl/uploads/sites/13/2024/07/res_265_2023_modifica_res_1482_2022.pdf",
         "https://dga.mop.gob.cl/uploads/sites/13/2024/07/res_1482_2022.pdf"
       ],
-      "revisado": "2026-12-21"
+      "revisado": "2026-12-22"
     },
     "dga-areas-restriccion": {
       "hash": "94f2d6bdbe7d92999779a596427b9b486e3b389cde67be936215b3c4ebaa8ab9",
@@ -320,7 +321,7 @@
         "https://dga.mop.gob.cl/uploads/sites/13/2023/07/res_216.pdf",
         "https://dga.mop.gob.cl/uploads/sites/13/2024/07/areas_restriccion_16-03-2026.xlsx"
       ],
-      "revisado": "2026-12-21"
+      "revisado": "2026-12-22"
     },
     "dga-zonas-prohibicion": {
       "hash": "458b910154bc2aa104beaf9f987642413c70c1ce26f20bf8fa7ab5ea1075cc56",
@@ -395,7 +396,7 @@
         "https://dga.mop.gob.cl/uploads/sites/13/2023/07/res_11_2021.pdf",
         "https://dga.mop.gob.cl/uploads/sites/13/2024/07/zonas_prohibicion-16-03-2026.xlsx"
       ],
-      "revisado": "2026-12-21"
+      "revisado": "2026-12-22"
     }
   },
   "cambios": []
