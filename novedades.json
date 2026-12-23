@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-22T14:34:32-03:00",
+  "generado": "2026-12-23T14:21:04-03:00",
   "fuentes": [
     {
       "id": "dga-noticias",
@@ -11,19 +11,19 @@
       "id": "diario-oficial",
       "ok": false,
       "items": 0,
-      "error": "sin lectura en 4 de 7 días (2026-12-21: el sumario no tiene la estructura esperada; 2026-12-19: el sumario no tiene la estructura esperada; 2026-12-18: el sumario no tiene la estructura esperada; 2026-12-17: el sumario no tiene la estructura esperada)"
+      "error": "sin lectura en 5 de 7 días (2026-12-22: el sumario no tiene la estructura esperada; 2026-12-21: el sumario no tiene la estructura esperada; 2026-12-19: el sumario no tiene la estructura esperada; 2026-12-18: el sumario no tiene la estructura esperada; 2026-12-17: el sumario no tiene la estructura esperada)"
     },
     {
       "id": "leychile-codigo-aguas",
-      "ok": false,
-      "items": 0,
-      "error": "JSON: el servicio JSON no devolvió la norma; XML: HTTP 401 al leer https://www.leychile.cl/Consulta/obtxml"
-    },
-    {
-      "id": "leychile-ley-21435",
       "ok": true,
       "items": 1,
       "error": null
+    },
+    {
+      "id": "leychile-ley-21435",
+      "ok": false,
+      "items": 0,
+      "error": "JSON: el servicio JSON no devolvió la norma; XML: HTTP 401 al leer https://www.leychile.cl/Consulta/obtxml"
     },
     {
       "id": "dga-legislacion",
@@ -67,7 +67,7 @@
       "url": "https://dga.mop.gob.cl/direccion-general-de-aguas-del-mop-ha-estado-desplegada-en-terreno-por-contingencia-de-los-bronces/",
       "documento": null,
       "identificador": null,
-      "nuevo": true
+      "nuevo": false
     },
     {
       "id": "dga-noticias:987613881",
@@ -190,15 +190,15 @@
       "nuevo": false
     },
     {
-      "id": "leychile-ley-21435:1174443:2026-10-09",
-      "fuente_id": "leychile-ley-21435",
+      "id": "leychile-codigo-aguas:5605:2026-10-09",
+      "fuente_id": "leychile-codigo-aguas",
       "clase": "modificacion",
       "fecha": "2026-10-09",
-      "titulo": "REFORMA EL CÓDIGO DE AGUAS",
+      "titulo": "FIJA TEXTO DEL CODIGO DE AGUAS",
       "extracto": null,
-      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1174443&idVersion=2026-10-09",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=5605&idVersion=2026-10-09",
       "documento": null,
-      "identificador": "idNorma 1174443",
+      "identificador": "idNorma 5605",
       "nuevo": false
     },
     {
