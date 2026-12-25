@@ -23,7 +23,8 @@
     "leychile-codigo-aguas:5605:2026-10-09": "2026-12-16",
     "leychile-ley-21435:1174443:2026-10-09": "2026-12-16",
     "dga-noticias:987613881": "2026-12-20",
-    "dga-noticias:987613893": "2026-12-22"
+    "dga-noticias:987613893": "2026-12-22",
+    "diario-oficial:CVE-2922325": "2026-12-24"
   },
   "paginas": {
     "dga-legislacion": {
@@ -399,36 +400,9 @@
       "revisado": "2026-12-24"
     }
   },
-  "cambios": [
-    {
-      "fuente_id": "dga-legislacion",
-      "url": "https://dga.mop.gob.cl/legislacion/",
-      "detectado": "2026-12-24",
-      "enlaces_nuevos": []
-    },
-    {
-      "fuente_id": "dga-patente-no-uso",
-      "url": "https://dga.mop.gob.cl/derechos-de-agua/patente-por-no-uso/",
-      "detectado": "2026-12-24",
-      "enlaces_nuevos": []
-    },
-    {
-      "fuente_id": "dga-decretos-escasez",
-      "url": "https://dga.mop.gob.cl/derechos-de-agua/proteccion-de-las-fuentes/decretos-de-escasez-2/",
-      "detectado": "2026-12-24",
-      "enlaces_nuevos": []
-    },
-    {
-      "fuente_id": "dga-zonas-prohibicion",
-      "url": "https://dga.mop.gob.cl/derechos-de-agua/proteccion-de-las-fuentes/zonas-de-prohibicion/",
-      "detectado": "2026-12-24",
-      "enlaces_nuevos": []
-    },
-    {
-      "fuente_id": "dga-areas-restriccion",
-      "url": "https://dga.mop.gob.cl/derechos-de-agua/proteccion-de-las-fuentes/areas-de-restriccion/",
-      "detectado": "2026-12-24",
-      "enlaces_nuevos": []
-    }
-  ]
+  "cambios": [],
+  "diario_oficial": {
+    "fecha": "2026-12-24",
+    "edicion": 44632
+  }
 }

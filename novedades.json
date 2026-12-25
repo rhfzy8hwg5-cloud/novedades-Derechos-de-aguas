@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-24T14:17:02-03:00",
+  "generado": "2026-12-24T21:19:21-03:00",
   "fuentes": [
     {
       "id": "dga-noticias",
@@ -9,21 +9,21 @@
     },
     {
       "id": "diario-oficial",
-      "ok": false,
-      "items": 0,
-      "error": "sin lectura en 5 de 7 días (2026-12-24: el sumario no tiene la estructura esperada; 2026-12-22: el sumario no tiene la estructura esperada; 2026-12-21: el sumario no tiene la estructura esperada; 2026-12-19: el sumario no tiene la estructura esperada; 2026-12-18: el sumario no tiene la estructura esperada)"
+      "ok": true,
+      "items": 1,
+      "error": null
     },
     {
       "id": "leychile-codigo-aguas",
-      "ok": false,
-      "items": 0,
-      "error": "JSON: el servicio JSON no devolvió la norma; XML: HTTP 401 al leer https://www.leychile.cl/Consulta/obtxml"
+      "ok": true,
+      "items": 1,
+      "error": null
     },
     {
       "id": "leychile-ley-21435",
-      "ok": false,
-      "items": 0,
-      "error": "JSON: el servicio JSON no devolvió la norma; XML: HTTP 401 al leer https://www.leychile.cl/Consulta/obtxml"
+      "ok": true,
+      "items": 1,
+      "error": null
     },
     {
       "id": "dga-legislacion",
@@ -80,6 +80,18 @@
       "documento": null,
       "identificador": null,
       "nuevo": false
+    },
+    {
+      "id": "diario-oficial:CVE-2922325",
+      "fuente_id": "diario-oficial",
+      "clase": "acto",
+      "fecha": "2026-12-19",
+      "titulo": "Resolución exenta número 2.425, de 2026.- Ordena el cierre de bocatomas del río San Francisco y aquellas provenientes de cauces, canales, sistemas de captación, conducción, acumulación o distribución que reciban aportes de dicho río, o de otros cursos de agua hidráulicamente conectados",
+      "extracto": null,
+      "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php?date=19-12-2026&edition=44628-B",
+      "documento": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/19/44628-B/01/2922325.pdf",
+      "identificador": "CVE-2922325",
+      "nuevo": true
     },
     {
       "id": "dga-noticias:987613828",
@@ -187,6 +199,30 @@
       "url": "https://dga.mop.gob.cl/dga-capacita-a-servicios-sanitarios-rurales-de-la-region-metropolitana-en-toma-de-muestras-de-calidad-en-pozos/",
       "documento": null,
       "identificador": null,
+      "nuevo": false
+    },
+    {
+      "id": "leychile-codigo-aguas:5605:2026-10-09",
+      "fuente_id": "leychile-codigo-aguas",
+      "clase": "modificacion",
+      "fecha": "2026-10-09",
+      "titulo": "FIJA TEXTO DEL CODIGO DE AGUAS",
+      "extracto": "Ley 21841 Art. 2 D.O. 09.10.2026",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=5605&idVersion=2026-10-09",
+      "documento": null,
+      "identificador": "idNorma 5605",
+      "nuevo": false
+    },
+    {
+      "id": "leychile-ley-21435:1174443:2026-10-09",
+      "fuente_id": "leychile-ley-21435",
+      "clase": "modificacion",
+      "fecha": "2026-10-09",
+      "titulo": "REFORMA EL CÓDIGO DE AGUAS",
+      "extracto": "Ley 21841 Art. 1 N° 1 D.O. 09.10.2026; Ley 21841 Art. 1 N° 2 a) D.O. 09.10.2026; Ley 21841 Art. 1 N° 2 b) D.O. 09.10.2026; Ley 21841 Art. 1 N° 3 a), i y ii D.O. 09.10.2026; Ley 21841 Art. 1 N° 3 b) D.O. 09.10.2026; Ley 21841 Art. 1 N° 4 D.O. 09.10.2026; Ley 21841 Art. 1 N° 5 D.O. 09.10.2026",
+      "url": "https://www.bcn.cl/leychile/navegar?idNorma=1174443&idVersion=2026-10-09",
+      "documento": null,
+      "identificador": "idNorma 1174443",
       "nuevo": false
     },
     {
@@ -298,36 +334,5 @@
       "nuevo": false
     }
   ],
-  "cambios": [
-    {
-      "fuente_id": "dga-legislacion",
-      "url": "https://dga.mop.gob.cl/legislacion/",
-      "detectado": "2026-12-24",
-      "enlaces_nuevos": []
-    },
-    {
-      "fuente_id": "dga-patente-no-uso",
-      "url": "https://dga.mop.gob.cl/derechos-de-agua/patente-por-no-uso/",
-      "detectado": "2026-12-24",
-      "enlaces_nuevos": []
-    },
-    {
-      "fuente_id": "dga-decretos-escasez",
-      "url": "https://dga.mop.gob.cl/derechos-de-agua/proteccion-de-las-fuentes/decretos-de-escasez-2/",
-      "detectado": "2026-12-24",
-      "enlaces_nuevos": []
-    },
-    {
-      "fuente_id": "dga-zonas-prohibicion",
-      "url": "https://dga.mop.gob.cl/derechos-de-agua/proteccion-de-las-fuentes/zonas-de-prohibicion/",
-      "detectado": "2026-12-24",
-      "enlaces_nuevos": []
-    },
-    {
-      "fuente_id": "dga-areas-restriccion",
-      "url": "https://dga.mop.gob.cl/derechos-de-agua/proteccion-de-las-fuentes/areas-de-restriccion/",
-      "detectado": "2026-12-24",
-      "enlaces_nuevos": []
-    }
-  ]
+  "cambios": []
 }

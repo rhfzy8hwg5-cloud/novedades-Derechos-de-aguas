@@ -61,6 +61,14 @@ class ErrorFuente(Exception):
     """Fallo al leer una fuente; el mensaje se publica en novedades.json."""
 
 
+class ErrorRobots(ErrorFuente):
+    """robots.txt excluye la dirección (pedida o alcanzada por redirección)."""
+
+    def __init__(self, mensaje: str, url: str):
+        super().__init__(mensaje)
+        self.url = url
+
+
 # --------------------------------------------------------------------------
 # Utilidades de texto y fecha
 # --------------------------------------------------------------------------
@@ -190,16 +198,22 @@ class Cliente:
             self._robots[base] = Robots(texto)
         return self._robots[base]
 
-    def get(self, url: str, **kw) -> requests.Response:
-        if not self._robots_de(url).permite(url):
-            raise ErrorFuente(f"robots.txt no permite leer {url}")
-        self._esperar(urlsplit(url).netloc)
-        try:
-            r = self.sesion.get(url, timeout=TIMEOUT, **kw)
-        except requests.RequestException as e:
-            self.registro.append({"url": url, "estado": None})
-            raise ErrorFuente(f"{type(e).__name__} al leer {url}") from e
-        self.registro.append({"url": r.url, "estado": r.status_code})
+    def get(self, url: str, params=None) -> requests.Response:
+        """GET que comprueba robots.txt también en cada redirección."""
+        destino = requests.Request("GET", url, params=params).prepare().url
+        for _ in range(6):
+            if not self._robots_de(destino).permite(destino):
+                raise ErrorRobots(f"robots.txt no permite leer {destino}", destino)
+            self._esperar(urlsplit(destino).netloc)
+            try:
+                r = self.sesion.get(destino, timeout=TIMEOUT, allow_redirects=False)
+            except requests.RequestException as e:
+                self.registro.append({"url": destino, "estado": None})
+                raise ErrorFuente(f"{type(e).__name__} al leer {url}") from e
+            self.registro.append({"url": r.url, "estado": r.status_code})
+            if not r.is_redirect:
+                break
+            destino = urljoin(destino, r.headers["Location"])
         if r.status_code != 200:
             raise ErrorFuente(f"HTTP {r.status_code} al leer {url}")
         return r
@@ -297,17 +311,80 @@ def leer_diario_oficial(fuente: dict, cliente, estado: dict) -> dict:
     dias = int(fuente.get("dias", 7))
     hoy = ahora().date()
     items, fallos = [], []
+    conocidas: dict[date, int] = {}  # día -> número de edición
+    pendientes = []  # días con más de una edición
     for n in range(dias):
         dia = hoy - timedelta(days=n)
         try:
             r = cliente.get(fuente["url"], params={"date": dia.strftime("%d-%m-%Y")})
             items += _actos_sumario(fid, r.text, r.url, dia, terminos)
+            m = re.search(r"[?&]edition=(\d+)", r.url)
+            if m:
+                conocidas[dia] = int(m.group(1))
+        except ErrorRobots as e:
+            if "select_edition" in e.url:
+                pendientes.append(dia)
+            else:
+                fallos.append(f"{dia.isoformat()}: {e}")
         except ErrorFuente as e:
             fallos.append(f"{dia.isoformat()}: {e}")
+    if not conocidas and estado.get("diario_oficial"):
+        previo = estado["diario_oficial"]
+        conocidas[date.fromisoformat(previo["fecha"])] = previo["edicion"]
+    for dia in sorted(pendientes):
+        try:
+            numero, actos = _varias_ediciones(fid, fuente["url"], cliente, dia, conocidas, terminos)
+            conocidas[dia] = numero
+            items += actos
+        except ErrorFuente as e:
+            fallos.append(f"{dia.isoformat()}: {e}")
+    if conocidas:
+        ultimo = max(conocidas)
+        estado["diario_oficial"] = {"fecha": ultimo.isoformat(), "edicion": conocidas[ultimo]}
     resultado = {"items": items}
     if fallos:
         resultado["error"] = f"sin lectura en {len(fallos)} de {dias} días ({'; '.join(fallos)})"
     return resultado
+
+
+def _varias_ediciones(fid, url, cliente, dia: date, conocidas, terminos):
+    """Lee las ediciones de un día que tiene más de una (N, N-B, N-C...).
+
+    El sitio muestra esos días un selector que robots.txt excluye. Se pide en
+    cambio index.php con el número de edición, que sí está permitido. El número
+    se estima desde un día cercano (una edición por día, salvo domingos) y solo
+    se acepta si los PDF del sumario corresponden a esa fecha y edición.
+    """
+    if not conocidas:
+        raise ErrorFuente("día con varias ediciones y sin número de edición de referencia")
+    ancla = min(conocidas, key=lambda d: abs((d - dia).days))
+    paso = 1 if dia > ancla else -1
+    habiles = sum(
+        1 for i in range(1, abs((dia - ancla).days) + 1)
+        if (ancla + timedelta(days=i * paso)).weekday() != 6
+    )
+    estimada = conocidas[ancla] + paso * habiles
+
+    def leer(edicion: str):
+        r = cliente.get(url, params={"date": dia.strftime("%d-%m-%Y"), "edition": edicion})
+        ruta = f"/publicaciones/{dia:%Y/%m/%d}/{edicion}/"
+        return r if ruta in r.text else None
+
+    for desvio in (0, -1, 1, -2, 2):
+        numero = estimada + desvio
+        r = leer(str(numero))
+        if r is None:
+            continue
+        actos = _actos_sumario(fid, r.text, r.url, dia, terminos)
+        for letra in "BCD":
+            extra = leer(f"{numero}-{letra}")
+            if extra is None:
+                if letra == "B":
+                    raise ErrorFuente(f"no se pudo leer la segunda edición ({numero}-B)")
+                break
+            actos += _actos_sumario(fid, extra.text, extra.url, dia, terminos)
+        return numero, actos
+    raise ErrorFuente("día con varias ediciones y no se pudo determinar su número")
 
 
 def _actos_sumario(fid, pagina: str, url: str, dia: date, terminos) -> list[dict]:
@@ -461,7 +538,9 @@ def leer_vigilancia(fuente: dict, cliente, estado: dict) -> dict:
         destino = urljoin(r.url, a["href"])
         if EXT_DOCUMENTO.search(destino) and destino not in enlaces:
             enlaces[destino] = limpiar(a)
-    huella = hashlib.sha256(texto.encode("utf-8")).hexdigest()
+    # Botones del portal que aparecen y desaparecen sin que cambie el contenido.
+    sin_botones = re.sub(r"\s+", " ", texto.replace("Descargar todos los archivos (.zip)", " ")).strip()
+    huella = hashlib.sha256(sin_botones.encode("utf-8")).hexdigest()
 
     paginas = estado.setdefault("paginas", {})
     previo = paginas.get(fid)

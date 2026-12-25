@@ -86,6 +86,11 @@ El archivo entregado corresponde a la tercera ejecución, por eso todos los item
 
 **Pendiente:** solicitar la API-KEY a la BCN y conocer el formato de la nueva API para adaptar el lector. El script no intenta saltar el bloqueo.
 
+## Correcciones del 25-12-2026
+
+1. **Días con más de una edición del Diario Oficial.** Esos días (17, 18, 19, 21, 22 y 24 de diciembre) el sitio redirige a `select_edition.php`, que `robots.txt` no permite; el script llegaba ahí por la redirección y luego no reconocía la página. Ahora `robots.txt` se comprueba en cada redirección y las ediciones se piden por número a `index.php`, que sí está permitido (`edition=44628`, `44628-B`, `44628-C`). El número se estima desde un día cercano y solo se acepta si los PDF corresponden a esa fecha y edición. Con el arreglo apareció la Res. Ex. DGA N° 2.425 (CVE-2922325, edición 44.628-B del 19-12-2026), que se había omitido.
+2. **Falsos cambios en las páginas de la DGA.** El 24-12-2026 el sitio retiró un botón "Descargar todos los archivos (.zip)" y las cinco páginas se informaron como modificadas. En cuatro se comprobó que ese era el único cambio; en Zonas de prohibición se asumió, por coincidir fecha y cantidad de documentos. El botón ya no se considera y los cinco avisos se retiraron.
+
 ## Supuestos de diseño
 
 1. `clase`: `noticia` para DGA, `acto` para el Diario Oficial, `modificacion` para LeyChile. `norma` queda disponible sin uso.

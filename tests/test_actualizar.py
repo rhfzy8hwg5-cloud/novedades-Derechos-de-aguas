@@ -173,3 +173,33 @@ Allow: /edicionelectronica/index.php
     assert not robots.permite(base + "/edicionelectronica/normas_particulares.php?date=15-12-2026")
     assert robots.permite(base + "/publicaciones/2026/12/15/44624/01/111.pdf")
     assert not robots.permite(base + "/publicaciones/2026/12/15/44624/02/111.pdf")
+
+
+def test_dia_con_dos_ediciones(monkeypatch):
+    """El selector está excluido por robots.txt: se lee index.php por número."""
+    from datetime import datetime
+    monkeypatch.setattr(af, "ahora", lambda: datetime(2026, 12, 16, 9, 0, tzinfo=af.ZONA))
+    raiz = "https://www.diariooficial.interior.gob.cl/edicionelectronica/"
+    segunda = SUMARIO.replace("/44624/01/111", "/44624-B/01/333").replace("CVE-111", "CVE-333")
+
+    class Cliente:
+        def get(self, url, params=None):
+            dia, edicion = params["date"], params.get("edition")
+            if dia == "16-12-2026":
+                return Respuesta(raiz + "index.php?date=16-12-2026&edition=44625", "<td class='title1'></td>")
+            if edicion is None:
+                raise af.ErrorRobots("excluido", raiz + "select_edition.php?date=15-12-2026")
+            cuerpo = {"44624": SUMARIO, "44624-B": segunda}.get(edicion, "sin publicaciones")
+            return Respuesta(f"{raiz}index.php?date={dia}&edition={edicion}", cuerpo)
+
+    fuente = dict(FUENTES[1], dias=2)
+    salida = af.recolectar([fuente], estado_vacio(), Cliente())
+    assert salida["fuentes"][0]["ok"] is True
+    assert {it["identificador"] for it in salida["items"]} == {"CVE-111", "CVE-333"}
+
+
+def test_boton_del_portal_no_es_un_cambio():
+    estado = estado_vacio()
+    af.recolectar([FUENTES[2]], estado, ClienteFalso({"legislacion": PAGINA % " Descargar todos los archivos (.zip)"}))
+    segunda = af.recolectar([FUENTES[2]], estado, ClienteFalso({"legislacion": PAGINA % ""}))
+    assert segunda["cambios"] == []
