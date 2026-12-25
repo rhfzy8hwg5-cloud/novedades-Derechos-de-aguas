@@ -155,7 +155,7 @@
         "https://dga.mop.gob.cl/uploads/sites/13/2023/07/circular_2_2016.pdf",
         "https://dga.mop.gob.cl/uploads/sites/13/2023/07/circular_1_2016.pdf"
       ],
-      "revisado": "2026-12-24"
+      "revisado": "2026-12-25"
     },
     "dga-patente-no-uso": {
       "hash": "efc105fa618458f3f83eebf99b044d4f047f1c505a4f090609b12c617734d7d0",
@@ -189,7 +189,7 @@
         "https://dga.mop.gob.cl/uploads/sites/13/2024/07/Listado_PNU_2024.xls",
         "https://dga.mop.gob.cl/uploads/sites/13/2024/07/Listado_Patente_2023.xls"
       ],
-      "revisado": "2026-12-24"
+      "revisado": "2026-12-25"
     },
     "dga-decretos-escasez": {
       "hash": "437618573bff4734d4ed73905ca9b35c1c840ccfba0ebcfce190bce0b0640f6f",
@@ -203,7 +203,7 @@
         "https://dga.mop.gob.cl/uploads/sites/13/2024/07/res_265_2023_modifica_res_1482_2022.pdf",
         "https://dga.mop.gob.cl/uploads/sites/13/2024/07/res_1482_2022.pdf"
       ],
-      "revisado": "2026-12-24"
+      "revisado": "2026-12-25"
     },
     "dga-areas-restriccion": {
       "hash": "e9fbc32cf791fe58305e93530d191aa1cc1291aa88402391a70221d573ea3e33",
@@ -322,7 +322,7 @@
         "https://dga.mop.gob.cl/uploads/sites/13/2023/07/res_216.pdf",
         "https://dga.mop.gob.cl/uploads/sites/13/2024/07/areas_restriccion_16-03-2026.xlsx"
       ],
-      "revisado": "2026-12-24"
+      "revisado": "2026-12-25"
     },
     "dga-zonas-prohibicion": {
       "hash": "9c6274fec701c254f4a961d505e571f13e6e28d2777376554c7a816ea70ee6eb",
@@ -397,7 +397,7 @@
         "https://dga.mop.gob.cl/uploads/sites/13/2023/07/res_11_2021.pdf",
         "https://dga.mop.gob.cl/uploads/sites/13/2024/07/zonas_prohibicion-16-03-2026.xlsx"
       ],
-      "revisado": "2026-12-24"
+      "revisado": "2026-12-25"
     }
   },
   "cambios": [],
