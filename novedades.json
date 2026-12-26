@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-25T14:14:50-03:00",
+  "generado": "2026-12-26T13:27:18-03:00",
   "fuentes": [
     {
       "id": "dga-noticias",
@@ -10,7 +10,7 @@
     {
       "id": "diario-oficial",
       "ok": true,
-      "items": 1,
+      "items": 0,
       "error": null
     },
     {
@@ -79,18 +79,6 @@
       "url": "https://dga.mop.gob.cl/dga-ordena-el-cierre-de-bocatomas-del-rio-san-francisco-y-de-cauces-canales-o-sistemas-que-reciben-sus-aportes/",
       "documento": null,
       "identificador": null,
-      "nuevo": false
-    },
-    {
-      "id": "diario-oficial:CVE-2922325",
-      "fuente_id": "diario-oficial",
-      "clase": "acto",
-      "fecha": "2026-12-19",
-      "titulo": "Resolución exenta número 2.425, de 2026.- Ordena el cierre de bocatomas del río San Francisco y aquellas provenientes de cauces, canales, sistemas de captación, conducción, acumulación o distribución que reciban aportes de dicho río, o de otros cursos de agua hidráulicamente conectados",
-      "extracto": null,
-      "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php?date=19-12-2026&edition=44628-B",
-      "documento": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/19/44628-B/01/2922325.pdf",
-      "identificador": "CVE-2922325",
       "nuevo": false
     },
     {
