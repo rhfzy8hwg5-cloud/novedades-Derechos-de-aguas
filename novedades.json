@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-28T17:50:26-03:00",
+  "generado": "2026-12-29T15:03:56-03:00",
   "fuentes": [
     {
       "id": "dga-noticias",
@@ -57,6 +57,30 @@
     }
   ],
   "items": [
+    {
+      "id": "dga-noticias:987613984",
+      "fuente_id": "dga-noticias",
+      "clase": "noticia",
+      "fecha": "2026-12-29",
+      "titulo": "Datos públicos de monitoreos de calidad de aguas de la DGA permiten comparar niveles actuales e históricos de río Mapocho",
+      "extracto": "El Visualizador de Calidad de Aguas, disponible en la página web del Organismo, permite revisar de manera fácil y rápida la información que permanentemente publica la Dirección General de Aguas, en el marco de las funciones que le encomiendan los artículos 129 bis 3 y 299 del Código de Aguas.",
+      "url": "https://dga.mop.gob.cl/datos-publicos-de-monitoreos-de-calidad-de-aguas-de-la-dga-permiten-comparar-niveles-actuales-e-historicos-de-rio-mapocho/",
+      "documento": null,
+      "identificador": null,
+      "nuevo": true
+    },
+    {
+      "id": "dga-noticias:987613979",
+      "fuente_id": "dga-noticias",
+      "clase": "noticia",
+      "fecha": "2026-12-26",
+      "titulo": "DGA deja sin efecto orden de cierre de bocatomas del río San Francisco y de cauces, canales o sistemas que reciben sus aportes",
+      "extracto": "La resolución exenta DGA RMS N°2469, firmada por la Directora Regional de Aguas de la Región Metropolitana, se basa técnicamente en la resolución exenta CP N° 31018 de fecha 26 de diciembre de la Secretaría Regional Ministerial de Salud Metropolitana.",
+      "url": "https://dga.mop.gob.cl/dga-deja-sin-efecto-orden-de-cierre-de-bocatomas-del-rio-san-francisco-y-de-cauces-canales-o-sistemas-que-reciben-sus-aportes/",
+      "documento": null,
+      "identificador": null,
+      "nuevo": true
+    },
     {
       "id": "diario-oficial:CVE-2925657",
       "fuente_id": "diario-oficial",
@@ -284,31 +308,38 @@
       "documento": null,
       "identificador": null,
       "nuevo": false
-    },
-    {
-      "id": "dga-noticias:987613047",
-      "fuente_id": "dga-noticias",
-      "clase": "noticia",
-      "fecha": "2026-09-02",
-      "titulo": "DGA participó en primera Exposición de Montaña y Antártica en la Escuela Militar",
-      "extracto": "El subsecretario del MOP, Nicolás Balmaceda, visitó el stand del organismo, donde los asistentes pudieron conocer el trabajo que realiza la DGA para el monitoreo de 25 glaciares representativos de todo el país",
-      "url": "https://dga.mop.gob.cl/dga-participo-en-primera-exposicion-de-montana-y-antartica-en-la-escuela-militar/",
-      "documento": null,
-      "identificador": null,
-      "nuevo": false
-    },
-    {
-      "id": "dga-noticias:987613039",
-      "fuente_id": "dga-noticias",
-      "clase": "noticia",
-      "fecha": "2026-08-31",
-      "titulo": "Estudiantes de Caldera representaron a Chile en Premio Junior del Agua en Estocolmo",
-      "extracto": "Los jóvenes expusieron ante el jurado su proyecto, que propone el uso biológico de la almeja y la macha como sistemas de filtración natural para el control de la contaminación de aguas costeras.",
-      "url": "https://dga.mop.gob.cl/estudiantes-de-caldera-representaron-a-chile-en-premio-junior-del-agua-en-estocolmo/",
-      "documento": null,
-      "identificador": null,
-      "nuevo": false
     }
   ],
-  "cambios": []
+  "cambios": [
+    {
+      "fuente_id": "dga-legislacion",
+      "url": "https://dga.mop.gob.cl/legislacion/",
+      "detectado": "2026-12-29",
+      "enlaces_nuevos": [
+        {
+          "texto": "Circular DGA N° 11, de 28 de diciembre de 2026. Deja sin efecto la Circular DGA N° 6/2026, de 15 de abril de 2026, y funda menta las modificaciones que incorporará la Circular que la reemplace.",
+          "url": "https://dga.mop.gob.cl/uploads/sites/13/2024/06/Circular-DGA-N°-11-de-28-de-diciembre-de-2026.zip"
+        },
+        {
+          "texto": "Circular DGA N° 12, de 28 de diciembre de 2026. Imparte instrucciones para resolver los recursos de reconsideración presentados en contra de las resoluciones que fijan los listados de derechos de aprovechamiento afectos a pago de patente por no utiliza ción de las aguas y otros procesos admi nistrativos que indica.",
+          "url": "https://dga.mop.gob.cl/uploads/sites/13/2024/06/Circular-DGA-N°-12-de-28-de-diciembre-de-2026.pdf"
+        }
+      ]
+    },
+    {
+      "fuente_id": "dga-patente-no-uso",
+      "url": "https://dga.mop.gob.cl/derechos-de-agua/patente-por-no-uso/",
+      "detectado": "2026-12-29",
+      "enlaces_nuevos": [
+        {
+          "texto": "Circular DGA N° 12, de 28 de diciembre de 2026. Imparte instrucciones para resolver los recursos de reconsideración presentados en contra de las resoluciones que fijan los listados de derechos de aprovechamiento afectos a pago de patente por no utiliza ción de las aguas y otros procesos admi nistrativos que indica.",
+          "url": "https://dga.mop.gob.cl/uploads/sites/13/2024/06/Circular-DGA-N°-12-de-28-de-diciembre-de-2026.pdf"
+        },
+        {
+          "texto": "Circular N°12, de fecha 28 de diciembre de 2026, que imparte instrucciones para resolver los recursos de reconsideración presentados en contra de las resoluciones que fijan los listados de derechos de aprovechamiento afectos a pago de patente por no utilización de las aguas y otros procesos administrativos que indica.",
+          "url": "https://dga.mop.gob.cl/uploads/sites/13/2024/07/Circular-DGA-N°12-2026.zip"
+        }
+      ]
+    }
+  ]
 }
