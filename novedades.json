@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-29T15:03:56-03:00",
+  "generado": "2026-12-30T16:41:35-03:00",
   "fuentes": [
     {
       "id": "dga-noticias",
@@ -58,6 +58,18 @@
   ],
   "items": [
     {
+      "id": "dga-noticias:987614040",
+      "fuente_id": "dga-noticias",
+      "clase": "noticia",
+      "fecha": "2026-12-30",
+      "titulo": "DGA presenta a Organizaciones de Usuarios de Aguas nueva guía operativa para directores y sistema de información",
+      "extracto": "Las herramientas están destinadas a apoyar la gestión de las OUA, fortalecer su gobernanza y facilitar el cumplimiento de la normativa vigente, contribuyendo a una administración más eficiente y transparente de los recursos hídricos.",
+      "url": "https://dga.mop.gob.cl/dga-presenta-a-organizaciones-de-usuarios-de-aguas-nueva-guia-operativa-para-directores-y-sistema-de-informacion/",
+      "documento": null,
+      "identificador": null,
+      "nuevo": true
+    },
+    {
       "id": "dga-noticias:987613984",
       "fuente_id": "dga-noticias",
       "clase": "noticia",
@@ -65,6 +77,18 @@
       "titulo": "Datos públicos de monitoreos de calidad de aguas de la DGA permiten comparar niveles actuales e históricos de río Mapocho",
       "extracto": "El Visualizador de Calidad de Aguas, disponible en la página web del Organismo, permite revisar de manera fácil y rápida la información que permanentemente publica la Dirección General de Aguas, en el marco de las funciones que le encomiendan los artículos 129 bis 3 y 299 del Código de Aguas.",
       "url": "https://dga.mop.gob.cl/datos-publicos-de-monitoreos-de-calidad-de-aguas-de-la-dga-permiten-comparar-niveles-actuales-e-historicos-de-rio-mapocho/",
+      "documento": null,
+      "identificador": null,
+      "nuevo": false
+    },
+    {
+      "id": "dga-noticias:987613991",
+      "fuente_id": "dga-noticias",
+      "clase": "noticia",
+      "fecha": "2026-12-29",
+      "titulo": "Invitamos a participar en consulta ciudadana del MOP sobre desalinización",
+      "extracto": "La iniciativa busca indagar en el nivel de conocimiento de la ciudadanía sobre desalinización, para la posterior difusión de la nueva normativa en este ámbito. El proceso estará abierto hasta el 5 de febrero de 2027.",
+      "url": "https://dga.mop.gob.cl/invitamos-a-participar-en-consulta-ciudadana-del-mop-sobre-desalinizacion/",
       "documento": null,
       "identificador": null,
       "nuevo": true
@@ -79,7 +103,7 @@
       "url": "https://dga.mop.gob.cl/dga-deja-sin-efecto-orden-de-cierre-de-bocatomas-del-rio-san-francisco-y-de-cauces-canales-o-sistemas-que-reciben-sus-aportes/",
       "documento": null,
       "identificador": null,
-      "nuevo": true
+      "nuevo": false
     },
     {
       "id": "diario-oficial:CVE-2925657",
@@ -281,30 +305,6 @@
       "titulo": "Se realiza primera sesión del año de Mesa Estratégica de Recursos Hídricos de Aysén",
       "extracto": "La iniciativa busca coordinar en un espacio de diálogo y trabajo multisectorial a actores públicos, privados y de la sociedad civil para promover acuerdos entre las distintas partes que conviven en la cuenca del río Aysén.",
       "url": "https://dga.mop.gob.cl/se-realiza-primera-sesion-del-ano-de-mesa-estrategica-de-recursos-hidricos-de-aysen/",
-      "documento": null,
-      "identificador": null,
-      "nuevo": false
-    },
-    {
-      "id": "dga-noticias:987613122",
-      "fuente_id": "dga-noticias",
-      "clase": "noticia",
-      "fecha": "2026-09-16",
-      "titulo": "DGA del MOP fortalece red de monitoreo hídrico con nuevas estaciones en la Región de Antofagasta",
-      "extracto": "Además, se proyecta incorporar antes de fin de año nuevos puntos de monitoreo en el litoral regional.",
-      "url": "https://dga.mop.gob.cl/dga-del-mop-fortalece-red-de-monitoreo-hidrico-con-nuevas-estaciones-en-la-region-de-antofagasta/",
-      "documento": null,
-      "identificador": null,
-      "nuevo": false
-    },
-    {
-      "id": "dga-noticias:987613076",
-      "fuente_id": "dga-noticias",
-      "clase": "noticia",
-      "fecha": "2026-09-07",
-      "titulo": "DGA encabezó cuarta sesión de Mesa Estratégica de Recursos Hídricos (MERH) de cuenca del Elqui",
-      "extracto": "Para el segundo semestre de 2026 está programada al menos una MERH en cada una de las 22 cuencas priorizadas.",
-      "url": "https://dga.mop.gob.cl/dga-encabezo-cuarta-sesion-de-mesa-estrategica-de-recursos-hidricos-merh-de-cuenca-del-elqui/",
       "documento": null,
       "identificador": null,
       "nuevo": false
