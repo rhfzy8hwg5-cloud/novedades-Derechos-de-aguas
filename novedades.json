@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-30T16:41:35-03:00",
+  "generado": "2026-12-31T14:55:40-03:00",
   "fuentes": [
     {
       "id": "dga-noticias",
@@ -67,7 +67,7 @@
       "url": "https://dga.mop.gob.cl/dga-presenta-a-organizaciones-de-usuarios-de-aguas-nueva-guia-operativa-para-directores-y-sistema-de-informacion/",
       "documento": null,
       "identificador": null,
-      "nuevo": true
+      "nuevo": false
     },
     {
       "id": "dga-noticias:987613984",
@@ -91,7 +91,7 @@
       "url": "https://dga.mop.gob.cl/invitamos-a-participar-en-consulta-ciudadana-del-mop-sobre-desalinizacion/",
       "documento": null,
       "identificador": null,
-      "nuevo": true
+      "nuevo": false
     },
     {
       "id": "dga-noticias:987613979",
