@@ -1,5 +1,5 @@
 {
-  "generado": "2026-12-31T14:55:40-03:00",
+  "generado": "2027-01-01T15:14:48-03:00",
   "fuentes": [
     {
       "id": "dga-noticias",
@@ -33,9 +33,9 @@
     },
     {
       "id": "dga-patente-no-uso",
-      "ok": true,
+      "ok": false,
       "items": 0,
-      "error": null
+      "error": "ReadTimeout al leer https://dga.mop.gob.cl/derechos-de-agua/patente-por-no-uso/"
     },
     {
       "id": "dga-decretos-escasez",
