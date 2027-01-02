@@ -1,5 +1,5 @@
 {
-  "generado": "2027-01-01T15:14:48-03:00",
+  "generado": "2027-01-02T13:55:24-03:00",
   "fuentes": [
     {
       "id": "dga-noticias",
@@ -33,9 +33,9 @@
     },
     {
       "id": "dga-patente-no-uso",
-      "ok": false,
+      "ok": true,
       "items": 0,
-      "error": "ReadTimeout al leer https://dga.mop.gob.cl/derechos-de-agua/patente-por-no-uso/"
+      "error": null
     },
     {
       "id": "dga-decretos-escasez",
@@ -57,6 +57,18 @@
     }
   ],
   "items": [
+    {
+      "id": "diario-oficial:CVE-2922370",
+      "fuente_id": "diario-oficial",
+      "clase": "acto",
+      "fecha": "2027-01-02",
+      "titulo": "Resolución exenta número 3.763, de 2026.- Aprueba Minuta N° 27 de 18 de agosto de 2026, que actualiza Minuta N° 35 de 25 de julio de 2025, del Departamento de Conservación y Protección de Recursos Hídricos, que contiene propuesta metodológica sobre: I. Tramitación de solicitudes de caudal disponible para diluir en cauces naturales; y II. Determinación de caudal disponible para diluir",
+      "extracto": null,
+      "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php?date=02-01-2027&edition=44638",
+      "documento": "https://www.diariooficial.interior.gob.cl/publicaciones/2027/01/02/44638/01/2922370.pdf",
+      "identificador": "CVE-2922370",
+      "nuevo": true
+    },
     {
       "id": "dga-noticias:987614040",
       "fuente_id": "dga-noticias",
@@ -103,18 +115,6 @@
       "url": "https://dga.mop.gob.cl/dga-deja-sin-efecto-orden-de-cierre-de-bocatomas-del-rio-san-francisco-y-de-cauces-canales-o-sistemas-que-reciben-sus-aportes/",
       "documento": null,
       "identificador": null,
-      "nuevo": false
-    },
-    {
-      "id": "diario-oficial:CVE-2925657",
-      "fuente_id": "diario-oficial",
-      "clase": "acto",
-      "fecha": "2026-12-26",
-      "titulo": "Resolución exenta número 2.469, de 2026.- Deja sin efecto orden de cierre de bocatomas del río San Francisco y aquellas provenientes de cauces, canales, sistemas de captación, conducción, acumulación o distribución que reciban aportes de dicho río, o de otros cursos de agua hidráulicamente conectados",
-      "extracto": null,
-      "url": "https://www.diariooficial.interior.gob.cl/edicionelectronica/index.php?date=26-12-2026&edition=44633-B",
-      "documento": "https://www.diariooficial.interior.gob.cl/publicaciones/2026/12/26/44633-B/01/2925657.pdf",
-      "identificador": "CVE-2925657",
       "nuevo": false
     },
     {
